@@ -10,3 +10,11 @@ INFJ 职场拿高薪开源手册：选岗、成果证据、晋升、跳槽与谈
 - 微信：AIPMAndy
 - X：https://x.com/AIPMAndy
 - 内容免费使用。企业合作或个人陪跑请先沟通，公开页不公示价格。
+
+## [INFJ 职业发展手册](https://aipmandy.github.io/infj-high-salary-guide/)
+
+- [筛选岗位](https://aipmandy.github.io/infj-high-salary-guide/#roles) 先看岗位要解决的业务问题，再对照自己的经验，避免只凭人格类型选工作。
+- [整理成果证据](https://aipmandy.github.io/infj-high-salary-guide/#resources) 用成果证据台账记录自己负责的工作、结果和能核实结果的材料。
+- [练习面试或谈薪](https://aipmandy.github.io/infj-high-salary-guide/#scripts) 按场景选择话术，把方括号里的示例换成自己的真实经历。
+- [比较录用条件](https://aipmandy.github.io/infj-high-salary-guide/#calculator) 把月薪、薪数和现金奖金换算到同一年度，再单独核对福利与股权条件。
+- [制定 30 天行动计划](https://aipmandy.github.io/infj-high-salary-guide/#plan) 按计划准备七份材料，逐步完成定位、举证、沟通和复盘。计划不保证涨薪。
